@@ -1,5 +1,9 @@
 # TheAltText Frontend
 
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 **AI-Powered Alt Text Generator — React UI**
 
 A [GlowStarLabs](https://glowstarlabs.com) product by [Audrey Evans](https://meetaudreyevans.com)
